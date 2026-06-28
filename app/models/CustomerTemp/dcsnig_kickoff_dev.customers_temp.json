@@ -1,0 +1,17 @@
+[{
+  "_id": {
+    "$oid": "66c6be75203540af9f2f5ccb"
+  },
+  "name": "123456",
+  "isTemp": 1,
+  "locations": [],
+  "createdBy": "sumanat.p",
+  "updatedBy": "sumanat.p",
+  "createdAt": {
+    "$date": "2024-08-22T04:28:37.900Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-22T04:28:37.900Z"
+  },
+  "__v": 0
+}]

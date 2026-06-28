@@ -1,0 +1,449 @@
+[{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b752"
+  },
+  "username": "sumanat.p",
+  "name": "Sumanat",
+  "nickname": "oil",
+  "roles": [
+    "user",
+    "sale"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b753"
+  },
+  "username": "sirakarn.s",
+  "name": "Sirakarn",
+  "nickname": "nui",
+  "roles": [
+    "user",
+    "sale"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b754"
+  },
+  "username": "tirawut.w",
+  "name": "Tirawut",
+  "nickname": "aui",
+  "roles": [
+    "user",
+    "presale",
+    "presale-leader"
+  ],
+  "skills": [
+    "switching",
+    "wireless",
+    "routing:basic",
+    "security:basic",
+    "uc:basic"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b755"
+  },
+  "username": "boonchai.a",
+  "name": "Boonchai",
+  "nickname": "blue",
+  "roles": [
+    "user",
+    "presale",
+    "presale-leader"
+  ],
+  "skills": [
+    "switching",
+    "routing:basic",
+    "uc:basic",
+    "uc:advance"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b756"
+  },
+  "username": "suradech.p",
+  "name": "Suradech",
+  "nickname": "o",
+  "roles": [
+    "user",
+    "presale"
+  ],
+  "skills": [
+    "switching",
+    "wireless",
+    "routing:basic",
+    "security:basic",
+    "security:advance",
+    "sangfor",
+    "sdwan",
+    "aci/dci",
+    "dna"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b757"
+  },
+  "username": "navasun.t",
+  "name": "Navasun",
+  "nickname": "sun",
+  "roles": [
+    "user",
+    "presale"
+  ],
+  "skills": [
+    "switching",
+    "wireless",
+    "routing:basic",
+    "security:basic",
+    "sdwan",
+    "uc:basic",
+    "uc:advance"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b758"
+  },
+  "username": "siwat.s",
+  "name": "Siwat",
+  "nickname": "new",
+  "roles": [
+    "user",
+    "cabling",
+    "cabling-leader"
+  ],
+  "skills": [
+    "cabling"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b759"
+  },
+  "username": "sompong.c",
+  "name": "Sompong",
+  "nickname": "pong",
+  "roles": [
+    "user",
+    "cabling"
+  ],
+  "skills": [
+    "cabling"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b75a"
+  },
+  "username": "yodsak.p",
+  "name": "Yodsak",
+  "nickname": "karn-man",
+  "roles": [
+    "user",
+    "cabling"
+  ],
+  "skills": [
+    "cabling"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b75b"
+  },
+  "username": "phongsakorn.l",
+  "name": "Phongsakorn",
+  "nickname": "note",
+  "roles": [
+    "user",
+    "data-center-leader",
+    "data-center"
+  ],
+  "skills": [
+    "dc-room"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b75c"
+  },
+  "username": "meena.r",
+  "name": "Meena",
+  "nickname": "meena",
+  "roles": [
+    "user",
+    "data-center"
+  ],
+  "skills": [
+    "dc-room"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b75d"
+  },
+  "username": "chukiat.d",
+  "name": "Chukiat",
+  "nickname": "kai",
+  "roles": [
+    "user",
+    "delivery-admin"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b75e"
+  },
+  "username": "watcharee.b",
+  "name": "Watcharee",
+  "nickname": "pao",
+  "roles": [
+    "user",
+    "delivery-admin"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b75f"
+  },
+  "username": "karnchana.s",
+  "name": "Karnchana",
+  "nickname": "karn-woman",
+  "roles": [
+    "user",
+    "admin"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b760"
+  },
+  "username": "pichet.p",
+  "name": "Pichet",
+  "nickname": "joke",
+  "roles": [
+    "user",
+    "engineer",
+    "engineer-leader"
+  ],
+  "skills": [
+    "switching",
+    "routing:basic",
+    "routing:advance",
+    "security:basic",
+    "sp"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b761"
+  },
+  "username": "tanate.c",
+  "name": "Tanate",
+  "nickname": "neng",
+  "roles": [
+    "user",
+    "engineer",
+    "engineer-leader"
+  ],
+  "skills": [
+    "switching",
+    "routing:basic",
+    "uc:basic",
+    "uc:advance"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b762"
+  },
+  "username": "damrongsak.s",
+  "name": "Damrongsak Supphatchai",
+  "nickname": "golf-eng",
+  "roles": [
+    "user",
+    "engineer"
+  ],
+  "skills": [
+    "switching",
+    "wireless",
+    "routing:basic",
+    "routing:advance",
+    "security:basic",
+    "aci/dci",
+    "dna",
+    "sp"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b763"
+  },
+  "username": "thanyaphrued.k",
+  "name": "Thanyaphrued Klaharn",
+  "nickname": "bum-man",
+  "roles": [
+    "user",
+    "engineer"
+  ],
+  "skills": [
+    "switching",
+    "wireless",
+    "routing:basic",
+    "security:basic",
+    "security:advance",
+    "sangfor",
+    "sdwan"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b764"
+  },
+  "username": "suttipat.p",
+  "name": "Suttipat Pruksawan",
+  "nickname": "mai",
+  "roles": [
+    "user",
+    "engineer"
+  ],
+  "skills": [
+    "switching",
+    "wireless",
+    "routing:basic",
+    "security:basic",
+    "solarwinds",
+    "uc:basic"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b765"
+  },
+  "username": "nattorn.l",
+  "name": "Nattorn Lertbamphensap",
+  "nickname": "art",
+  "roles": [
+    "user",
+    "engineer"
+  ],
+  "skills": [
+    "switching",
+    "wireless",
+    "routing:basic",
+    "security:basic",
+    "uc:basic",
+    "uc:advance"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b766"
+  },
+  "username": "puttipong.j",
+  "name": "Puttipong Jirachaiprasiti",
+  "nickname": "pan",
+  "roles": [
+    "user",
+    "engineer"
+  ],
+  "skills": [
+    "switching",
+    "wireless",
+    "routing:basic"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b767"
+  },
+  "username": "apichart.w",
+  "name": "Apichart Wanatampitak",
+  "nickname": "whan",
+  "roles": [
+    "user",
+    "project-manager"
+  ],
+  "skills": [
+    "Project Mgmt"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b768"
+  },
+  "username": "arisa.p",
+  "name": "Arisa Pratumsuwan",
+  "nickname": "fon-pm",
+  "roles": [
+    "user",
+    "project-manager"
+  ],
+  "skills": [
+    "project mgmt"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b769"
+  },
+  "username": "supapong.p",
+  "name": "Supapong Puttayangkura",
+  "nickname": "big",
+  "roles": [
+    "user",
+    "appdev",
+    "appdev-leader"
+  ],
+  "skills": [
+    "dev:lang:python",
+    "dev:lang:js",
+    "dev:os:ubuntu",
+    "dev:sys:haproxy",
+    "dev:db:mongo",
+    "dev:db:mssql",
+    "dev:cisco:uccx"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b76a"
+  },
+  "username": "rasik.d",
+  "name": "Rasik Da-kliang",
+  "nickname": "film",
+  "roles": [
+    "user",
+    "appdev",
+    "appdev-leader"
+  ],
+  "skills": [
+    "dev:lang:java",
+    "dev:social:line",
+    "dev:social:fb",
+    "dev:os:windows",
+    "dev:db:mssql",
+    "dev:cisco:cucm",
+    "dev:cisco:uccx"
+  ]
+},
+{
+  "_id": {
+    "$oid": "66ab2b20dc9a6f9309b3b76b"
+  },
+  "username": "thanyathorn.m",
+  "name": "Thanyathorn Maneeratchakit",
+  "nickname": "air",
+  "roles": [
+    "user",
+    "appdev"
+  ],
+  "skills": [
+    "dev:lang:js",
+    "dev:db:mongo"
+  ]
+}]

@@ -1,0 +1,7 @@
+{
+  "semi": true,
+  "bracketSameLine": true,
+  "jsxBracketSameLine": true,
+  "singleQuote": false,
+  "printWidth": 120
+}

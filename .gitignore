@@ -1,0 +1,11 @@
+test/
+node_modules/
+*.bak
+.env
+.env.local
+nodemon.json
+ssl/*
+app/uploads/*
+!ssl/README.md
+uploads/*
+!uploads/README.md

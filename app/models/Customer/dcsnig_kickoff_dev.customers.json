@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "66ac6fdf085a945aee04cb0a"
+  },
+  "accNumber": "52007092",
+  "isTemp": 0,
+  "name": "Customer A",
+  "createdAt": {
+    "$date": "2024-08-07T00:00:00.000Z"
+  },
+  "createBy": "Someone.S",
+  "updatedAt": {
+    "$date": "2024-08-07T00:00:00.000Z"
+  },
+  "updatedBy": "Someone.S"
+},
+{
+  "_id": {
+    "$oid": "66ac6fdf085a945aee04cb0b"
+  },
+  "accNumber": "52007766",
+  "isTemp": 0,
+  "name": "Customer B",
+  "createdAt": {
+    "$date": "2024-08-07T00:00:00.000Z"
+  },
+  "createBy": "Someone.S",
+  "updatedAt": {
+    "$date": "2024-08-07T00:00:00.000Z"
+  },
+  "updatedBy": "Someone.S"
+}]

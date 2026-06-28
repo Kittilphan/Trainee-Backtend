@@ -1,0 +1,42 @@
+const uploadFields = [
+  { name: "filePO", maxCount: 10 },
+  { name: "fileQuotation", maxCount: 10 },
+  { name: "fileOther", maxCount: 10 },
+  { name: "presaleFileBom", maxCount: 10 },
+  { name: "presaleFileTor", maxCount: 10 },
+
+  { name: "presaleFileDiagram", maxCount: 10 },
+  { name: "presaleSurveyPicture", maxCount: 30 },
+  { name: "presaleFileBom", maxCount: 10 },
+  { name: "presaleFileConfig", maxCount: 10 },
+  { name: "presaleFileTor", maxCount: 10 },
+  { name: "presaleFileComply", maxCount: 10 },
+  { name: "presaleFileProposal", maxCount: 10 },
+  { name: "presaleFilePresentation", maxCount: 10 },
+  { name: "presaleFilePoc", maxCount: 10 },
+  { name: "presaleFileFloorPlan", maxCount: 10 },
+
+  { name: "cablingFileDiagram", maxCount: 10 },
+  { name: "cablingSurveyPicture", maxCount: 30 },
+  { name: "cablingFileBom", maxCount: 10 },
+  { name: "cablingFileConfig", maxCount: 10 },
+  { name: "cablingFileTor", maxCount: 10 },
+  { name: "cablingFileComply", maxCount: 10 },
+  { name: "cablingFileProposal", maxCount: 10 },
+  { name: "cablingFilePresentation", maxCount: 10 },
+  { name: "cablingFilePoc", maxCount: 10 },
+  { name: "cablingFileFloorPlan", maxCount: 10 },
+
+  { name: "dataCenterFileDiagram", maxCount: 10 },
+  { name: "dataCenterSurveyPicture", maxCount: 30 },
+  { name: "dataCenterFileBom", maxCount: 10 },
+  { name: "dataCenterFileConfig", maxCount: 10 },
+  { name: "dataCenterFileTor", maxCount: 10 },
+  { name: "dataCenterFileComply", maxCount: 10 },
+  { name: "dataCenterFileProposal", maxCount: 10 },
+  { name: "dataCenterFilePresentation", maxCount: 10 },
+  { name: "dataCenterFilePoc", maxCount: 10 },
+  { name: "dataCenterFileFloorPlan", maxCount: 10 },
+];
+
+module.exports = uploadFields;
